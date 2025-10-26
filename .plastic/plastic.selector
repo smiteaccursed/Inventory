@@ -1,0 +1,4 @@
+repository "Inventory/Inventory@10170899732242@cloud"
+  path "/"
+    br "/main"
+    co "/main"
